@@ -73,6 +73,7 @@ env:
     dynatrace-infrastructure-test/test-repo-oss
     Dynatrace/dtctl
     dynatrace-oss/dtwiz
+    dtrnd-edge-components/dynatrace-source-link
 
 jobs:
   sign-job:
