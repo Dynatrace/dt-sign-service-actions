@@ -74,6 +74,7 @@ env:
     Dynatrace/dtctl
     dynatrace-oss/dtwiz
     dtrnd-edge-components/dynatrace-source-link
+    Dynatrace/dynatrace-bindplane-otel-collector
 
 jobs:
   sign-job:
